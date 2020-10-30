@@ -2,7 +2,7 @@
 
 Welcome to the Veracruz wiki.  For an introduction to the Veracruz project, see the following pages:
 
-* Motivation
+* [[Motivation|Motivation]]
 * What are Veracruz computations?
 * Who wrote Veracruz?
 * What is the Veracruz proxied attestation service?
