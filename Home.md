@@ -1,6 +1,6 @@
 # Veracruz: privacy-preserving collaborative compute
 
-Welcome to the Veracruz wiki.  For an introduction to the Veracruz project, see the following pages:
+Welcome to the Veracruz wiki.  For an introduction to the Veracruz project, see the following pages (feel free to add or change any information that you think is missing, misleading, or incorrect):
 
 * [[Motivation|Motivation]]
 * [[What are Veracruz computations?|What are Veracruz computations?]]
