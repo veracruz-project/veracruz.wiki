@@ -15,6 +15,6 @@ Alternatively, to learn how to contribute to Veracruz, see the following pages:
 * [[What do all the components do?]]
 * [[What is the Veracruz programming model?]]
 * [[Some common problems whilst building Veracruz, and their solution.]]
-* How do you test Veracruz?
-* How is Veracruz licensed?
-* How do I disclose a security vulnerability?
+* [[How do you test Veracruz?]]
+* [[How is Veracruz licensed?]]
+* [[How do I disclose a security vulnerability?]]
