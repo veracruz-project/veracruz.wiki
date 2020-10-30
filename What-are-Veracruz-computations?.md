@@ -1,5 +1,3 @@
-# What are Veracruz computations?
-
 At a high-level of abstraction, every Veracruz computation involves some number
 of data-owners trying to collaborate with a program owner.  Call the data sets
 of the respective data owners `Di` for `1 <= i <= N`, and the
