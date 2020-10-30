@@ -1,5 +1,3 @@
-# Motivation
-
 *Veracruz* is a research project exploring how secure distributed systems can
 be built using **strong containerisation technology** and **remote attestation**
 protocols.  Here, "strong containerisation" is an idiosyncratic term that we
