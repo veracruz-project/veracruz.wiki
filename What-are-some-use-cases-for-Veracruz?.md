@@ -1,5 +1,3 @@
-# What are some use-cases for Veracruz?
-
 We'll consider three potential Veracruz use-cases, here.  Some of these are of
 potential commercial interest, some are more of academic interest intended to
 demonstrate why some of Veracruz's design decisions were made.  The chosen
