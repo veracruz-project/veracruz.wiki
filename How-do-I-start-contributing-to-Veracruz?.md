@@ -1,0 +1,1 @@
+See [CONTRIBUTING](/veracruz-project/veracruz/blob/main/CONTRIBUTING.markdown) in the repo.
