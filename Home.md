@@ -3,6 +3,7 @@ Welcome to the *Veracruz* wiki.  For an introduction to the Veracruz project, se
 * [[Motivation]]
 * [[What are Veracruz computations?]]
 * [[Who wrote Veracruz?]]
+* [[What is the Veracruz threat model?]]
 * [[What is the Veracruz proxied attestation service?]]
 * [[What are some use-cases for Veracruz?]]
 * [[How does Veracruz compare to...]]
