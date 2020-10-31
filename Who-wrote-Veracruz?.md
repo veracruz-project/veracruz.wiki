@@ -1,0 +1,3 @@
+Veracruz began life as an internal research project within the Security research group within Arm Research, initially developed by Christopher Haster, Derek Miller, Dominic Mulligan, Nick Spinale, Hugo Vincent, and Shale Xiong.
+
+We now welcome contributions from anybody, and maintain a list of contributors to the Veracruz codebase in the `AUTHORS.markdwon` document in the Veracruz repository.  If you contribute a change, please make sure you also update the `AUTHORS.markdown` file too, to give yourself credit for contributing to the project!
