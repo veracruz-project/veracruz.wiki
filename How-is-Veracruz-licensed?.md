@@ -1,1 +1,1 @@
-Veracruz is licensed under the MIT open source license.  See the `LICENSE.markdown` file in the Veracruz repository for the full text of the license.
+Veracruz is licensed under the MIT open source license.  See the [`LICENSE.markdown`](/veracruz-project/veracruz/blob/main/LICENSE.markdown) file in the Veracruz repository for the full text of the license.
