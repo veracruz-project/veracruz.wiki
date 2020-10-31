@@ -7,6 +7,7 @@ Welcome to the *Veracruz* wiki.  For an introduction to the Veracruz project, se
 * [[What is the Veracruz proxied attestation service?]]
 * [[What are some use-cases for Veracruz?]]
 * [[How does Veracruz compare to...]]
+* [[What's next for Veracruz?]]
 
 Alternatively, to learn how to contribute to Veracruz, see the following pages:
 
