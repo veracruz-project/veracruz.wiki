@@ -1,0 +1,1 @@
+See [COMPONENTS](/veracruz-project/veracruz/blob/main/COMPONENTS.markdown) in the repo.
