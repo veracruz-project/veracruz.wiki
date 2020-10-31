@@ -1,0 +1,1 @@
+*Also*: see the [Veracruz homepage](https://veracruz-project.github.io) for the latest project news.
