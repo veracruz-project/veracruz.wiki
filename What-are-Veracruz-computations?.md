@@ -295,7 +295,7 @@ Aside from sandboxing the program, we also tightly control its capabilities.
 Specifically, the only capabilities that the WASM program can exploit are
 those explicitly granted to it, by the Veracruz runtime, and the program is
 given very few by Veracruz.  More will be said on this later in this section,
-and in [[What is the Veracruz programming mode?]]
+and in [[What is the Veracruz programming model?]]
 
 ## Why is `P` provisioned first?
 
