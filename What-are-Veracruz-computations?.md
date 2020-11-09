@@ -41,7 +41,7 @@ that is, externally to the Veracruz computation, for example before the
 computation starts &mdash; before everybody enrolls in a computation, as a way
 of furthering a collaboration.  Some situations where this makes sense will be
 discussed in
-[[What are some Veracruz use-cases?]]
+[[What are some use cases for Veracruz?]]
 This may seem like a strange choice, but it is intentional: Veracruz
 is capable of operating around existing trust relationships, and likewise
 protecting against the lack of a trust relationship, as the situation requires.
@@ -140,7 +140,7 @@ even inconvenient.  In other cases, there really is mutual distruct amongst all
 parties, in which case the data owners may demand to see the program that will
 be applied to their input data sets, for additional vetting, before enrolling in
 a computation.  Again, some of these will be discussed in
-[[What are some Veracruz use-cases?]]
+[[What are some use cases for Veracruz?]]
 
 Principals in a prospective Veracruz computation therefore need to carefully
 read the global policy file before committing to enrolling in a computation. In
@@ -427,7 +427,7 @@ computations, as we can use details of the state transition diagram to
 definitively know that a party to a computation has committed to some decision,
 safe in the knowledge that Veracruz will prevent that commitment from being
 reneged on.  An example will be discussed in
-[[What are some Veracruz use-cases?]]
+[[What are some use cases for Veracruz?]]
 
 ## Everything's provisioned.  Now what?
 
