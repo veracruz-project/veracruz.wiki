@@ -41,7 +41,7 @@ that is, externally to the Veracruz computation, for example before the
 computation starts &mdash; before everybody enrolls in a computation, as a way
 of furthering a collaboration.  Some situations where this makes sense will be
 discussed in
-&sect;[What are some Veracruz use-cases?](#what-are-some-veracruz-use-cases?).
+[[What are some Veracruz use-cases?]]
 This may seem like a strange choice, but it is intentional: Veracruz
 is capable of operating around existing trust relationships, and likewise
 protecting against the lack of a trust relationship, as the situation requires.
@@ -140,7 +140,7 @@ even inconvenient.  In other cases, there really is mutual distruct amongst all
 parties, in which case the data owners may demand to see the program that will
 be applied to their input data sets, for additional vetting, before enrolling in
 a computation.  Again, some of these will be discussed in
-&sect;[What are some Veracruz use-cases?](#what-are-some-veracruz-use-cases?)
+[[What are some Veracruz use-cases?]]
 
 Principals in a prospective Veracruz computation therefore need to carefully
 read the global policy file before committing to enrolling in a computation. In
@@ -154,7 +154,7 @@ their data set, to make sure that the program does not declassify secrets as a
 side-effect of the computation.
 
 We will discuss the Veracruz threat model in more detail, in
-&sect;[What is the Veracruz threat model?](#what-is-the-veracruz-thread-model?)
+[[What is the Veracruz threat model?]]
 
 ## The policy is acceptable.  Now what?
 
@@ -255,7 +255,7 @@ TrustZone and Intel's SGX, the answer in general is "no", at least not without
 using sophisticated side-channel attacks against the container, or subverting
 the container's security guarantees, somehow.  At present, we defend against
 neither of these &mdash; see
-&sect;[What is the Veracruz threat model?](#what-is-the-veracruz-threat-model?)
+[[What is the Veracruz threat model?]]
 for more details on the precise Veracruz threat model.
 
 One of our supported containerization technologies, Intel SGX, provides
@@ -295,7 +295,7 @@ Aside from sandboxing the program, we also tightly control its capabilities.
 Specifically, the only capabilities that the WASM program can exploit are
 those explicitly granted to it, by the Veracruz runtime, and the program is
 given very few by Veracruz.  More will be said on this later in this section,
-and in &sect;[What is the Veracruz programming mode?](#what-is-the-veracruz-programming-model?)
+and in [[What is the Veracruz programming mode?]]
 
 ## Why is `P` provisioned first?
 
@@ -356,7 +356,7 @@ program, `P`, is not declassified.  For example, a malicious data owner,
 conspiring with a results receiver, may load an *identity program* which
 produces as output one of the secret inputs passed to it (to properly understand
 how you program against Veracruz, see
-&sect;[What is the Veracruz programming model?](#what-is-the-veracruz-programming-model?))
+[[What is the Veracruz programming model?]],
 thereby granting the results receiver access to the input secret.  Moreover,
 even if the program, `P`, isn't so brazenly insecure as this, the output
 of many computations still gives away a lot of information about that
@@ -383,7 +383,7 @@ In future versions of Veracruz, the trusted runtime may supply additional
 services aside from a random number source to the program, `P`.  For instance,
 the runtime providing a cryptographic API to the program may make some use-cases
 easier to develop.  For more, see
-&sect;[What's next for Veracruz?](#what's-next-for-veracruz) for more details of
+[[What's next for Veracruz?]] for more details of
 our aspirations for future Veracruz features.
 
 ## Why does the Veracruz runtime have a lifecycle state?
@@ -427,7 +427,7 @@ computations, as we can use details of the state transition diagram to
 definitively know that a party to a computation has committed to some decision,
 safe in the knowledge that Veracruz will prevent that commitment from being
 reneged on.  An example will be discussed in
-&sect;[What are some Veracruz use-cases?](#what-are-some-veracruz-use-cases?)
+[[What are some Veracruz use-cases?]]
 
 ## Everything's provisioned.  Now what?
 
