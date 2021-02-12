@@ -23,4 +23,9 @@ the package `mexico_city_enclave` depends on `ring`, with features: `nitro` but 
 
 If you see an error message reference a missing feature in a dependency, this most likely means that the Cargo.lock file is out of date. Go into the crate directory (mexico_city_enclave in this case), delete Cargo.toml, and refetch again `cargo fetch`. This should find a commit with the correct feature set.
 
+Or delete all Cargo.lock files, since this is likely not the only one out of date:
+``` bash
+rm $(find -name 'Cargo.lock')
+```
+
 I think https://github.com/veracruz-project/veracruz/issues/60 fixes this.
