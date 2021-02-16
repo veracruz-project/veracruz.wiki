@@ -29,3 +29,19 @@ rm $(find -name 'Cargo.lock')
 ```
 
 I think https://github.com/veracruz-project/veracruz/issues/60 fixes this.
+
+### Submodules
+
+``` bash
+make[1]: Leaving directory '/work/veracruz/mexico-city'
+--- stderr
+error: File not found within search paths: sgx_tstd.edl
+```
+
+This most likely means you did a normal clone and don't have the most recent submodules.
+
+This command will update submodules:
+
+``` bash
+git submodule update --init --recursive
+```
