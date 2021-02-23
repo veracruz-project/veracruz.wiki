@@ -45,3 +45,11 @@ This command will update submodules:
 ``` bash
 git submodule update --init --recursive
 ```
+
+### Invalid IAS_TOKEN
+
+``` bash
+thread 'actix-rt:worker:2' panicked at 'no entry found for key', /work/veracruz/tabasco/src/attestation/sgx.rs:654:21
+```
+
+If your IAS_TOKEN is invalid, the response from Intel's attestation service does not contain the `X-IASReport-Signature` header, causing this error.
