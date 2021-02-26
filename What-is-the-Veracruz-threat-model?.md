@@ -8,7 +8,7 @@ and evaluate this with respect to any pre-existing trust relationships that they
 may have with other principals, as discussed in [[What are Veracruz computations?]].
 Moreover, in every Veracruz computation principals must trust:
 
-- The trusted Veracruz runtime.  NThis is assumed to be open, and auditable by
+- The trusted Veracruz runtime.  This is assumed to be open, and auditable by
   everybody prior to enrollment in the computation.  Note that principals must
   convince themselves that the trusted Veracruz runtime:
     - Only loads and executes whatever WASM program is provisioned into it by
