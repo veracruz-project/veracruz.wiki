@@ -8,6 +8,7 @@ Welcome to the *Veracruz* wiki.  For an introduction to the Veracruz project, se
 * [[What are some use-cases for Veracruz?]]
 * [[How does Veracruz compare to...]]
 * [[What's next for Veracruz?]]
+* [[Veracruz Attestation]]
 
 Alternatively, to learn how to contribute to Veracruz, see the following pages:
 
