@@ -13,8 +13,7 @@ describe the native attestation flows for each of the supported platforms.
 
 ## Intel SGX Attestation
 The diagram below shows a simplified Intel SGX Attestation protocol.
-#<img src="./sgx_attestation.svg" width="200px">
-
+[[images/sgx_attestation.svg]]
 
 As the diagram shows, there are 2 full back-and-forths between the client device
 and the Intel SGX device, and then a full back-and-forth between the client
