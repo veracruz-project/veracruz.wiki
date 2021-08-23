@@ -25,14 +25,14 @@ Intel Attestation Service.
 ## AWS Nitro Enclaves Attestation
 A simplified diagram showing the AWS Nitro Enclave Attestation flow is shown
 below.
-<img src="./nitro_attestation.svg" width="200px">
+[[images/nitro_attestation.svg]]
 
 The client authenticates the attestation document received from the veracruz runtime
 by authenticating it against the long-lived Nitro Root Attestation Certificate, which is
 provided to the client.
 
 ## Arm TrustZone Attestation
-<img src="./arm_attestation.svg" width="200px">
+[[images/arm_attestation.svg]]
 
 In theory, the PSA Attestation Token that the client receives from the Veracruz
 runtime can be authenticated using a PSA Attestation service operated by the platform vendor.
@@ -42,7 +42,7 @@ it.
 
 ## Veracruz Attestation
 The Veracruz Proxy Attestation flow with an Intel SGX client is shown below.
-<img src="./SGXProxy.svg" width="200px">
+[[images/SGXProxy.svg]]
 
 The Veracruz Proxy Attestation Flow abstracts the platform-dependent parts of the 
 attestation process to allow a single client to attest a veracruz runtime executing
