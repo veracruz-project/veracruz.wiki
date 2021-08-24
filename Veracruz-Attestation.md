@@ -37,8 +37,8 @@ provided to the client.
 In theory, the PSA Attestation Token that the client receives from the Veracruz
 runtime can be authenticated using a PSA Attestation service operated by the platform vendor.
 
-In reality, this infrastructure does not exist at this point, so Veracruz fakes 
-it.
+In reality, this infrastructure does not exist at this point. So, in lieu of existing infrastructure,
+Veracruz has stubbed out those portions of the attestation process as a demonstration of what might be done.
 
 ## Veracruz Attestation
 The Veracruz Proxy Attestation flow with an Intel SGX client is shown below.
