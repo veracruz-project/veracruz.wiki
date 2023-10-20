@@ -1,1 +1,1 @@
-See [COMPONENTS](/veracruz-project/veracruz/blob/main/docs/COMPONENTS.markdown) in the repo.
+See [COMPONENTS](/veracruz-project/veracruz/blob/main/docs/COMPONENTS.md) in the repo.
